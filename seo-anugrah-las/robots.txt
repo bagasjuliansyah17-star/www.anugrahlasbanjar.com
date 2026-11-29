@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://anugrahlas.co.id/sitemap.xml
+Sitemap: https://bagasjuliansyah17-star.github.io/www.anugrahlasbanjar.com/sitemap.xml
